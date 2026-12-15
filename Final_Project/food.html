@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quail as Food | Quail</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="audio-player.js"></script>
+  <script defer src="quail-sound.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <span class="brand">Quail</span>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li>
+            <a href="index.html" target="_blank" rel="noopener">
+              Life Stages <span aria-hidden="true">↗</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li><a href="food.html" aria-current="page">As Food</a></li>
+          <li>
+            <a href="history.html" target="_blank" rel="noopener">
+              History <span aria-hidden="true">↗</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="intro">
+      <h1>Quail as Food</h1>
+      <p>Quail is a small game bird that people often serve whole.</p>
+    </div>
+
+    <div class="feature">
+      <figure>
+        <button class="sound-photo" id="sound-photo" type="button"
+                aria-labelledby="sound-label food-photo"
+                aria-describedby="sound-help" disabled>
+          <span class="sr-only" id="sound-label">Hear the northern bobwhite call.</span>
+          <picture>
+            <source media="(max-width: 640px)" srcset="Image/Small_Cooked_Quail.jpg">
+            <img id="food-photo" src="Image/Big_Cooked_Quail.jpg"
+                 alt="Four browned quail served whole over a grain salad.">
+          </picture>
+        </button>
+
+        <figcaption id="sound-help">
+          Hover over the photo, click it, or tap it to hear a northern bobwhite.
+        </figcaption>
+
+        <audio id="quail-call" preload="none" hidden>
+          <source src="Audio/quail-call.mp3" type="audio/mpeg">
+          <source src="Audio/quail.ogg" type="audio/ogg">
+        </audio>
+
+        <p id="sound-status" class="sound-status" role="status"></p>
+      </figure>
+
+      <section class="reading">
+        <h2>Flavor and cooking</h2>
+        <section>
+          <h3>What does it taste like?</h3>
+          <p>Farm-raised quail is often described as tender and mild, with a richer flavor than chicken.</p>
+        </section>
+        <section>
+          <h3>How is it cooked?</h3>
+          <p>People roast, grill, or sear quail in a pan. Some cooks flatten the bird so the meat cooks evenly and the skin gets crisp.</p>
+        </section>
+        <section>
+          <h3>When is it ready?</h3>
+          <p>Use a food thermometer to check that the meat reaches 165°F (74°C), the USDA’s safe minimum for poultry.</p>
+        </section>
+      </section>
+    </div>
+
+    <section class="sources">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.dartagnan.com/quail-meat-history-and-cooking.html?fdid=cooking-guides">D’Artagnan — How to Cook Quail</a></li>
+        <li><a href="https://www.seriouseats.com/how-to-prepare-quail-for-cooking">Serious Eats — How to Debone and Spatchcock Quail</a></li>
+        <li><a href="https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry">USDA Food Safety and Inspection Service — Safe Internal Temperatures</a></li>
+      </ul>
+      <p>Recording by AntumDeluge, CC0. <a href="https://opengameart.org/content/quail-sound">Audio credit</a></p>
+    </section>
+
+    <nav class="page-actions" aria-label="Explore more pages">
+      <a class="page-button" href="index.html" target="_blank" rel="noopener">
+        Explore Quail Life Stages <span aria-hidden="true">↗</span>
+        <span class="sr-only">(opens in a new tab)</span>
+      </a>
+      <a class="page-button" href="history.html" target="_blank" rel="noopener">
+        Explore Quail History <span aria-hidden="true">↗</span>
+        <span class="sr-only">(opens in a new tab)</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Links marked ↗ open a new tab. To go back, switch to the previous tab.</p>
+  </footer>
+</body>
+</html>
