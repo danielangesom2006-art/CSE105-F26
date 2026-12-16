@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F4EFE4;
+    color: #253238;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2 {
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 12px 0;
+    font-size: 44px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 15px;
+    z-index: 10;
+    padding: 12px;
+    background-color: white;
+    color: #163C46;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+.hero {
+    background-color: #163C46;
+    color: white;
+    padding: 25px 6% 60px;
+}
+
+.hero-content {
+    align-items: center;
+    display: flex;
+    gap: 55px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1300px;
+}
+
+.hero-text {
+    flex: 1 1 40%;
+}
+
+.hero-image {
+    flex: 1 1 50%;
+    margin: 0;
+    text-align: center;
+}
+
+.hero-image img {
+    background-color: white;
+    border: 8px solid #F5B942;
+    border-radius: 43% 57% 52% 48% / 45% 40% 60% 55%;
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    max-width: 600px;
+    padding: 10px;
+    width: 100%;
+}
+
+.hero-image figcaption {
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+main {
+    width: calc(100% - 24px);
+    max-width: 720px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #163C46;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.task-entry,
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+input,
+button {
+    padding: 10px 12px;
+    border: 1px solid #163C46;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input {
+    flex: 1 1 160px;
+    min-width: 0;
+}
+
+button {
+    background-color: #163C46;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #245663;
+}
+
+:focus-visible {
+    outline: 3px solid #C55835;
+    outline-offset: 3px;
+}
+
+#task-list {
+    margin: 20px 0 0;
+    padding-left: 25px;
+}
+
+#task-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #D6D6D6;
+}
+
+.task-text {
+    display: block;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.completed .task-text {
+    color: #526268;
+    text-decoration: line-through;
+}
+
+footer {
+    padding: 10px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 20px 15px 40px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
